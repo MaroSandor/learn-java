@@ -1,0 +1,2 @@
+# Learn Java
+A beginner-friendly repository to learn the basics of Java programming. Covers syntax, variables, control flow, methods, object-oriented programming, and more — with clear examples and practice exercises.
